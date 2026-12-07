@@ -36,3 +36,5 @@ df["Date of birth"] = df["Date of birth"].apply(clean_date)
 
 dates = df["Date of birth"]
 print(dates)
+
+df.to_csv("output/clinical_metadata_task1_output.csv", index=False)
